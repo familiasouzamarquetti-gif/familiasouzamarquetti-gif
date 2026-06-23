@@ -1,0 +1,5 @@
+.env
+storage/logs/*
+storage/app/anexos/*
+!storage/logs/.gitkeep
+!storage/app/anexos/.gitkeep
